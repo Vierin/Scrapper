@@ -1,0 +1,8 @@
+beautifulsoup4
+googlesearch-python
+pandas
+python-dotenv
+PyYAML
+requests
+sib-api-v3-sdk
+streamlit

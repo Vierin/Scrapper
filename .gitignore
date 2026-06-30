@@ -1,0 +1,8 @@
+build
+config/__pycache__
+__pycache__
+.env
+config.yaml
+logs/
+config/emails_archive/
+config/emails.txt

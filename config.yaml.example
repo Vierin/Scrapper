@@ -1,0 +1,14 @@
+emails_per_day: 300
+
+scraper:
+  delay_seconds: 2
+  num_results: 50
+  retry_not_found_days: 7
+
+brevo:
+  folder_id: 13
+  template_id: 0
+  sender_email: ""
+  sender_name: ""
+  campaign_subject: ""
+  send_time: "10:00"
